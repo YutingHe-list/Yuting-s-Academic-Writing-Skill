@@ -1,0 +1,16 @@
+interface:
+  display_name: Yuting's Academic Writing Skill
+  short_description: Write and review papers with TPQ · 用 Yuting 的 TPQ 框架撰写和审阅论文
+  default_prompt: '$yuting-academic-writing-skill Use the TPQ Writing Framework to
+    identify my paper’s framing, central claim, and evidence gaps. Do not draft yet.
+
+    请用 TPQ 写作框架判断论文定位，概括核心主张并指出证据缺口，暂不写正文。'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
