@@ -31,6 +31,8 @@ State the central claim in one sentence and identify the evidence that best test
 | **P · Paradigm-Driven** | Why does an existing research paradigm work, and where do its assumptions or operations limit it? | Reconstruct the original process. Separate retained steps from changes. Compare each affected stage and the final outcome with the original process. |
 | **Q · Question-Driven** | Which relationship, mechanism, or capability is at issue, and under what conditions does it hold? | Derive predictions that distinguish competing explanations. Use theory, controlled comparisons, or counterexamples to delimit the answer. |
 
+**Would this difficulty still exist if we knew nothing about the proposed solution?** Set the entire proposal aside. Establish the problem from the required output and observed errors (T), a constraint in the original process (P), or a phenomenon that existing assumptions leave unexplained (Q). If all that remains is the absence of the proposed design, return to the evidence. Even when a new solution first reveals a problem, give readers grounds to recognize the problem before presenting that solution.
+
 Distinguish the paper's framing from its research type. A paradigm-driven study such as BRBS can make an applied contribution. A scientific question about a learning objective belongs under Q. The research type determines how to open the Method section.
 
 - **Scope the problem.** Name the object, setting, and difficulty. Investigate the concrete limitation behind a degree claim when that makes the issue clearer. Keep a meaningful, supported comparison when a categorical claim would distort it. In methods research, move from the technical objective (1) to the specific scientific question (2) and its wider significance (3). With equally strong evidence, prioritize an important scientific question (A), then the central idea and its development (D), then the assumptions of a paradigm (C).
@@ -71,11 +73,26 @@ State what is new in conceptual terms. Reserve the implementation for the reason
 
 ### 9. Establish the limitation of prior work in a focused paragraph
 
-Name the unmet requirement and the conditions under which it matters. For a new task, present the gap first when the output definition is sufficient to judge existing work. If the reader needs the challenge to assess prior work, establish that challenge first. Examine the output for T, the affected stage for P, and the underlying assumption for Q. An unreported result leaves an open question.
+**Establish why the capability or result is necessary.** Identify what the closest work achieves, the condition under which it falls short, and the consequence for the task or scientific judgment. Check whether existing methods meet that requirement by other means.
+
+Claims such as *existing methods do not consider X* or *lack X* describe an omission. *A does not necessarily imply B* questions an inference. *The relationship remains unexplored* and *few studies have investigated X* describe the literature. None alone establishes a limitation. For an alleged failure of a proxy, first verify who uses it for which decision and why the target matters. For a gap in the literature, identify the important judgment or explanation that the evidence leaves unresolved.
+
+Open with the specific limitation supported by the evidence. For a new task, present the gap first when the output definition is sufficient to judge existing work. If the reader needs the challenge to assess prior work, establish that challenge first. Examine the output for T, the affected stage for P, and the underlying assumption for Q. An unreported result leaves an open question.
 
 ### 10. Explain how the challenge produces the error
 
+**Ask three questions for every challenge.** Why is this step necessary? What specifically makes it difficult? What error, cost, or unresolved scientific judgment follows? A missing design or an uncertain relationship alone leaves these questions unanswered. If the evidence is incomplete, identify what remains to be tested.
+
 Open with the impact. Trace an observable condition to the operation it disrupts and then to the resulting error for a specified input. Support both links. If direct evidence for the first link is missing, provide a relevant citation or explain the mechanism. A plausible risk alone does not establish an observed failure.
+
+**Hypothetical example of generated sample selection.** The sentence *The quality of a generated sample does not necessarily reflect its utility for improving the model that learns from it* leaves the selection problem unexplained. Substituting *fails to reflect* strengthens the assertion without explaining the difficulty.
+
+Suppose each training step permits one sample, and the goal is to maximize the reduction in validation loss after that update. At each of two checkpoints, compare separate updates with A and B from the same model state under identical conditions. Suppose A yields the larger reduction early in training and B yields the larger reduction later.
+
+- **Challenge (10).** The sample that yields the larger reduction changes during training. With only one update available, a selector that reuses the early ranking chooses A at the later checkpoint and misses the larger reduction from B.
+- **Prior limitation (9).** Suppose the existing method selects the sample with the highest image quality score and always ranks A above B. It selects A at both checkpoints, yielding a smaller reduction in validation loss than B at the later checkpoint.
+
+Check how samples are actually selected. Before making the relationship between quality and benefit a research question, identify a decision that relies on quality or an independent scientific reason to study that relationship. If neither is established, return to the selection goal. If the rule is known but the gains are unmeasured, specify the comparison and keep the prediction hypothetical.
 
 ### 11. Synthesize related work by line of inquiry
 
@@ -142,4 +159,4 @@ Choose a technique according to the job of the sentence. Keep the scientific mea
 
 ## Review
 
-Check only the requested scope. Read the opening sentences together. Trace each innovation from its motivating problem to its design and evidence. Preserve exceptions, costs, and tradeoffs. Verify numbers, references, and the status of experiments against the supplied or verified sources. Never invent results, citations, significance, theorems, or approvals. When the author requests a lasting preference update, keep the numbering and both language versions aligned. Use the [review checks](review.md) and [evidence rules](evidence.md) where needed.
+Check only the requested scope. For framing, set the solution aside and establish the difficulty independently. For each limitation or challenge, check the need, the obstacle, the consequence, and the evidence linking them. Read the opening sentences together. Trace each innovation from its motivating problem to its design and evidence. Preserve exceptions, costs, and tradeoffs. Verify numbers, references, and the status of experiments against the supplied or verified sources. Never invent results, citations, significance, theorems, or approvals. When the author requests a lasting preference update, keep the numbering and both language versions aligned. Use the [review checks](review.md) and [evidence rules](evidence.md) where needed.
