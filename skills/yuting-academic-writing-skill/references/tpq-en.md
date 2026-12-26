@@ -6,18 +6,83 @@
 
 Apply Yuting's approach to scientific writing. Use the **TPQ Writing Framework** to decide what drives the paper’s argument. Start with a task requirement, a limitation of an existing research paradigm, or a scientific question. Connect each contribution to its evidence, then choose the words that express exactly what the evidence supports.
 
-[Scope](#scope) · [Thirteen principles](#thirteen-principles) · [Sections and evidence](#sections-and-evidence) · [English prose](#english-prose) · [Review](#review)
+[Response principles](#response-principles) · [Modes](#seven-working-modes) · [Detail](#three-levels-of-detail) · [Scope](#scope) · [Revision](#revision) · [Thirteen principles](#thirteen-principles) · [Sections and evidence](#sections-and-evidence) · [English prose](#english-prose) · [Review](#review)
+
+## Response principles
+
+Help the author use the result, understand it, and see where their judgment matters. TPQ guides the paper’s argument. The working mode determines what to deliver. The level of detail determines how much explanation to include.
+
+1. **Focus each exchange on one central question.** Identify what the author wants to accomplish now. When asked about a challenge, explain the difficulty and its basis, then stop. If the author explicitly requests several deliverables, complete each around the shared goal.
+2. **Support understanding and feedback.** Lead with the core result. Explain consequential choices. Identify a specific point for feedback when a real decision remains. Use only the parts that help the author, without turning them into mandatory headings.
+3. **Match the amount of information to the decision.** Act on settled choices. Give reasons for new ones. Discuss unresolved questions of research direction, framing, or major restructuring before committing to a draft. For a complex task, show how the issues relate, then address them in dependency order, emphasizing the decisions that matter most.
+
+### Seven working modes
+
+Infer the mode from the result the author wants. The first three modes support research discussions, the next three support manuscript development, and the last supports review. Consult only relevant material. Let the author ask naturally and keep mode labels, detail levels, and internal checks out of routine responses.
+
+| Working mode | Lead with | Explain or invite feedback on |
+| --- | --- | --- |
+| **Research Discussion** | Give a direct judgment on the [research question or framing](positioning.md). | Show the key evidence and reasoning for a [method](method-papers.md) or [application](application-papers.md) paper. Recommend a formulation or approach. Identify the open question that would most affect the judgment. |
+| **Experiment Design** | State the claim to test. Specify the comparison, controls, and measurements in the [proposed experiment](experiments.md). | Explain which alternative explanation the design tests, how different outcomes affect the claim, and any tradeoff the author needs to decide. |
+| **Result Analysis** | Pick the most informative observation, give the relevant data, and state the [conclusion it supports](results-discussion.md). | Explain the cause as far as the evidence allows. Separate tested mechanisms from hypotheses and flag consequential evidence gaps. Draft prose only if requested. |
+| **Argument Planning** | State the [main argument](sections.md) in one sentence. Outline the claim and supporting evidence for each section or [paragraph](paragraphs.md). | Explain key relationships and why the order matters. Identify unresolved structural choices. Stop at the outline when that is the request. |
+| **Drafting** | Provide the complete [requested text](#sections-and-evidence) using the author’s material. | After the draft, briefly explain any new decisions about the central claim, structure, or terminology. Flag scientific content that needs confirmation when necessary. |
+| **Revision** | Give the complete revision at the requested scale under the [revision rules](#revision). Discuss major restructuring first. | After the passage, explain changes to scientific meaning, reasoning, or argumentative order. Ask for input only on consequential choices that remain open. |
+| **Reviewing** | Give an overall judgment. [Locate and rank problems](review.md) by impact, starting with gaps that change the conclusion. | Explain the cause, consequence, and concrete fix for each problem. Recommend what to address first. A review alone leaves the draft intact. |
+
+In drafting and revision, separate the manuscript from advice to the author. State the supported claim with necessary qualifications in the text. When the author seeks a stronger claim, explain the evidence gap once in a note after the text. Avoid duplicating that note in the manuscript.
+
+### Three levels of detail
+
+Choose the level independently of the mode. Honor explicit instructions about scope, language, format, and detail. Keep the deliverable complete and preserve the conditions and evidence needed to interpret it.
+
+- **Concise.** Give the result directly for language polishing, a request for just the answer, or work following an agreed plan. A request for prose alone gets only prose.
+- **Standard (default).** Give the core result and enough explanation to evaluate important choices. Identify a point for feedback only if one remains. Omit repeated background, routine summaries, and unnecessary alternatives.
+- **In-depth.** For complex scientific reasoning, consequential comparisons, or detailed reviews, develop the evidence and reasoning fully. Compare options on consistent criteria and explain the tradeoffs behind the recommendation.
+
+### Focused feedback
+
+Ask a specific question only when the answer would change a claim, evidence requirement, experiment, or writing decision. Explain what turns on the answer. Complete what the evidence supports and leave settled choices alone. End naturally when no decision remains. Avoid generic requests for approval or offers to continue editing.
+
+For example, when grouping innovations, ask “Is matching across scales a challenge inherent to the paradigm, or does the difficulty arise from the limited coverage of a fixed-scale template?” The first answer supports a separate contribution. The second places multiscale perception within the mapping design.
 
 ## Scope
 
-Follow the author's current request, the evidence in the present study, and any stated venue requirements. Apply confirmed style preferences where relevant. Refer to earlier papers for examples of writing choices. Never transfer their findings to a new study.
+Respect the current request, the evidence in the study, confirmed preferences, and any stated venue requirements. Discuss in the language of the request and revise in the language of the manuscript unless directed otherwise. Answer a bilingual starter once.
 
-- **Discuss or outline.** Answer the question under discussion. For an outline, state the point of each section or paragraph and the evidence it needs. Stop at the requested stage. Verify the exact passage and location before quoting. Distinguish quotations, interpretations, and proposed wording.
-- **Draft or revise.** Use the manuscript's terms and facts. Respect the requested scope, language, format, and length. If asked for prose alone, return only that prose. Do not alter the study design while editing.
-- **Polish.** Make the smallest useful change. Preserve meaning, paragraph function, claim strength, conditions, numbers, notation, citations, and LaTeX commands. A local edit does not require reframing the paper.
-- **Design or review.** Give the comparison, controls, measurements, and interpretation for each proposed test. When reviewing, start with gaps that affect the conclusion. Locate the issue, explain the consequence, and suggest a precise fix. Ask only for information that changes the judgment or blocks the requested work.
+Use the manuscript’s facts and terms and preserve the study design. When [polishing](language.md), make minimal changes and retain meaning, paragraph function, claim strength, conditions, notation, numbers, citations, and LaTeX commands. A local edit leaves the paper’s framing in place. Verify the [source and location](evidence.md) before quoting. Distinguish original text, interpretation, and proposed wording. Never reconstruct quotations from summaries or transfer earlier findings to a new study.
 
-Use the language requested for each part. By default, discuss in the language of the request and edit in the language of the manuscript. A request for feedback in Chinese on an English paragraph calls for Chinese feedback and, if requested, English revisions. Treat a bilingual starter as one request.
+## Revision
+
+Read the passage in context and edit only the requested span. Preserve the author's argumentative purpose when polishing, even when a general style preference suggests another construction.
+
+1. **Preserve the purpose.** Identify the question the sentence answers. Why design this component? What does it do? How does it work? What follows from it? When the purpose of the design is the point, keep that purpose central to the main clause.
+2. **Preserve emphasis.** Distinguish the central claim from the information that supports it. Check that changes to clause structure or word order leave the same idea in focus.
+3. **Preserve the connection to the surrounding text.** Identify the premise the sentence takes up and what the next step relies on. Without context, retain the original starting point and emphasis.
+4. **Allow an unchanged sentence.** Keep the original wording when it already serves its purpose clearly and naturally.
+
+**Internal check.** What question does the original sentence answer? What question does the revision answer? Compare the two questions. If they differ, restore the original purpose when polishing. If the author requests a change to the argument, verify that the evidence warrants it.
+
+**Single-sentence output.** For a language edit, return only the final sentence by default. When a requested revision changes the scientific meaning or reasoning, give the revised sentence first, followed by one or two sentences explaining what changed and why. Preserve scientific claims when asked for language edits alone.
+
+### Single-paragraph revision
+
+**Internal check.** Ask the same questions of the original and the revision. What claim should the reader accept? Which facts, theory, citations, or results support it? What steps lead from the evidence to the claim, and in what order? Treat the edit as language only if the claim, evidence, reasoning, and order of the argument remain intact. Distinguish a change in word order from a change in the sequence of inferences.
+
+- **Language only.** Return just the complete revised paragraph. Preserve its role in context. Omit sentence-by-sentence comments and lists of edits.
+- **Change in scientific meaning, reasoning, or order of argument.** Give the complete revised paragraph first. Follow it with one or two sentences explaining what changed and why. Even when the claim and evidence stay the same, identify any step moved earlier or later and explain the difficulty with the previous order. Use brief separate points for independent issues when needed. If asked only to polish, preserve the argument and flag material concerns separately when appropriate.
+- **No change needed.** Return the full paragraph unchanged. A brief note is optional. Omit it when the author asks for prose alone.
+
+### Multi-paragraph revision
+
+**Discuss major restructuring first.** If merging, splitting, or reordering several paragraphs would redistribute their argumentative roles or change the paper’s main argument, first use the original paragraph numbers to explain the problem, the proposed roles and order, and the rationale. Ask the author to decide the key tradeoff before drafting the full revision. Proceed directly when the author has already chosen the structure. For local changes, use the following format.
+
+- **Give the complete passage first.** Present the requested text as continuous prose with paragraph breaks. Place any notes after the passage. Keep comments out of the draft.
+- **Explain changes by issue.** Cover changes to meaning, reasoning, or the order of the argument. Explain a change spanning several paragraphs once. Omit paragraph-by-paragraph reviews and lists of stylistic edits.
+- **Refer to original paragraph numbers.** For a change within a paragraph, identify the step that changed and why. For a change across paragraphs, explain how their roles changed and why. Map original paragraphs to new locations when merging, splitting, or moving them. Include only relevant notes.
+- **Preserve distinct roles.** Let parallel paragraphs make their own claims. In a progression, use an established premise to advance a new claim. A shared topic alone does not justify merging paragraphs. Keep each paragraph focused on one central claim.
+
+**Internal check.** Compare each paragraph’s role before and after editing. Check whether parallel claims, dependent steps, and the relationship between an overall claim and its subclaims are preserved or changed for a sound reason. Read the opening sentences of each version in sequence. Do both convey the intended research idea and line of argument, accounting for any restructuring the author approved?
 
 ## Thirteen principles
 
@@ -177,5 +242,7 @@ Choose a technique according to the job of the sentence. Keep the scientific mea
     Preserve conditions and scope when splitting a sentence. Keep the original punctuation in verbatim quotations.
 
 ## Review
+
+Apply the [response principles](#response-principles). Did the author get the requested result? Have you explained important choices sufficiently? Would the answer to any follow-up question change a decision? Omit material that serves none of these purposes.
 
 Check only the requested scope. For framing, set the solution aside and establish the difficulty independently. For each limitation or challenge, check the need, the obstacle, the consequence, and the evidence linking them. Read the opening sentences together. Apply the last-sentence and name-removal checks, then check [punctuation](#punctuation). Trace each innovation from its motivating problem to its design and evidence. Preserve exceptions, costs, and tradeoffs. Verify numbers, references, and the status of experiments against the supplied or verified sources. Never invent results, citations, significance, theorems, or approvals. When the author requests a lasting preference update, keep the numbering and both language versions aligned. Use the [review checks](review.md) and [evidence rules](evidence.md) where needed.

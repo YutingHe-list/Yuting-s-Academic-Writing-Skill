@@ -2,7 +2,7 @@
 
 *From framing a research question to choosing the right verb.*
 
-**English** · [简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [TPQ](#tpq-writing-framework) · [Example prompts](#example-prompts)
+**English** · [简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [TPQ](#tpq-writing-framework) · [What to expect](#what-to-expect) · [Example prompts](#example-prompts)
 
 **A scientific paper is an argument.** Before I write about a method, I ask what the paper needs to establish and what evidence would support that claim. I return to the same question when I choose the verb in a single sentence.
 
@@ -55,6 +55,24 @@ The skill covers 13 writing principles and 20 topics in English academic prose. 
 - **Develop the argument.** State one central claim in each paragraph's opening sentence. Place a citation, example, or experimental observation where it supports a specific inference. Cut the last sentence if removing it leaves the information and reasoning intact.
 - **Refine the language.** Choose a verb that captures the core idea. Reuse it or its derivatives in the abstract, introduction, method, and conclusion when they describe the same operation. Hide the method name and words like *novel*. Do the verb and object still identify the contribution?
 - **Review the evidence.** Trace each conclusion back to the comparison that supports it. Separate observations from explanations that still need testing.
+
+## What to expect
+
+Describe the result you need in your own words. The skill selects one of [seven working modes](skills/yuting-academic-writing-skill/references/tpq-en.md#seven-working-modes) and adjusts the detail to the decision at hand. You can also specify the format or ask for just the text.
+
+| Mode | What you receive |
+| --- | --- |
+| Research Discussion | A judgment, its basis, and a recommended way to frame the question. |
+| Experiment Design | A claim to test, controls, measurements, and what different outcomes would mean. |
+| Result Analysis | The key observation, the conclusion it supports, and any gaps in the explanation. |
+| Argument Planning | A one-sentence argument and an outline connecting claims to evidence. |
+| Drafting | A complete draft followed by a brief explanation of consequential new choices. |
+| Revision | A clean revision with any necessary notes after the text. Major restructuring starts with a proposal. |
+| Reviewing | An overall judgment, problems ranked by impact, and the first fix to make. |
+
+[Standard](skills/yuting-academic-writing-skill/references/tpq-en.md#three-levels-of-detail) is the default. The answer explains important choices and asks for feedback only when it would change the work. **Concise** suits wording edits and agreed plans. **In-depth** suits a close comparison or a detailed review.
+
+For example, if I ask what the Dice result supports, I get the observation and its limits. If I ask how to test branch retention, I get a comparison I can run.
 
 ## Example prompts
 
