@@ -47,6 +47,10 @@ For the six framing questions and paper-specific examples, consult the shared Ch
 
 Treat a scientific paper as an argument. Name the object and make a judgment about it in the first sentence. Develop each line of reasoning in causal or logical order. Put the inference, example, derivation, experiment, or citation at the step it supports. Cite a directly supporting source for any assertion without other evidence. Always attribute borrowed ideas, methods, and data.
 
+**Stop when the argument is complete.** End at the last necessary step, including the final parallel subclaim. Do not append a recap of the opening claim, a list of findings, or a statement of importance. Keep a consequence, condition, or scientific inference that the evidence establishes for the first time.
+
+**Last-sentence check.** Remove the final sentence. Does the paragraph lose necessary scientific information or a step in the reasoning? If neither is lost, delete it. If only a qualification or citation matters, attach it to the claim it supports.
+
 ### 3. Prefer established concepts and define new ones at first use
 
 Describe supporting details in familiar terms. When a new term or combination is central, identify its referent, defining property, and distinction from neighboring concepts. An expanded acronym or a description of its purpose alone leaves the concept undefined.
@@ -65,7 +69,9 @@ Use one line of reasoning when sufficient. If independent reasons support the op
 
 ### 7. Read the opening sentences as a short argument
 
-Read the first sentences in order. Each must advance the argument. Complete the current paragraph before preparing a transition. A dependent paragraph can reuse a premise and must make a new claim. Parallel paragraphs need no forced causal bridge. See [paragraph examples](paragraphs.md).
+Read the first sentences in order. Each must advance the argument. Never add a summary just to bridge paragraphs. Let the next opening sentence recover the premise it needs. A dependent paragraph can reuse a premise and must make a new claim. Parallel paragraphs need no forced causal bridge. See [paragraph examples](paragraphs.md).
+
+Watch for endings such as *Together, …*, *Taken together, …*, *Collectively, …*, *Overall, …*, *This highlights …*, and *These results underscore …*. Apply the last-sentence check. Delete the entire sentence if it only echoes a claim or praises a finding. Keep *This* with a clear referent when the predicate advances the reasoning, as in *This score determines which sample enters the next batch.*
 
 ### 8. Open an innovation paragraph with its central idea
 
@@ -113,7 +119,7 @@ Use the topic links for the shared Chinese case notes. Apply the same decision c
 | Section | Writing decision |
 | --- | --- |
 | [Title](title.md) and [Abstract](abstract.md) | Make the problem and central idea recognizable in the title. Build a self-contained abstract from problem to insight, design, and evidence. Keep the inspiration when the design would otherwise be hard to understand. |
-| [Introduction and contributions](introduction.md) | Establish why the study is needed. Give empirical evidence a separate contribution for all three approaches. Specify the task outcome, change to the paradigm, or test of a scientific prediction. With only a plan, reserve the place in an outline. |
+| [Introduction and contributions](introduction.md) | Establish why the study is needed. In each contribution, state what the study changes or tests. Never announce an innovation with *We introduce …*. Hide the method name and *new* or *novel* and check the verb and object as in [Core verb](#concepts-and-wording). Give empirical evidence a separate contribution for all three approaches. Specify the task outcome, change to the paradigm, or test of a scientific prediction. With only a plan, reserve the place in an outline. |
 | [Related Work](related-work.md) | Use the literature to establish a shared finding and its limits. Read the opening sentences without paper names to check the synthesis. |
 | [Theory](theory.md) and [Method](method-section.md) | Retain insightful proof steps in the main text. Move routine details to an appendix where useful. Use concise headings such as *Method for Purpose*. Split a complex innovation into two meaningful operations when appropriate. Recall the motivation briefly. Introduce each equation's purpose and inputs, explain its output, and connect it to the next operation. Hide the equations and verify that the prose still explains what to do. |
 | [Experimental design](experiments.md) and [setup](experiment-writing.md) | Test the contribution of the innovations and the extent to which the original problem is resolved. Group datasets, comparators, metrics, and implementation details around the comparisons in Results and Analysis. |
@@ -124,11 +130,14 @@ Use the topic links for the shared Chinese case notes. Apply the same decision c
 
 ## English prose
 
-Choose a technique according to the job of the sentence. Keep the scientific meaning and the scope of the evidence intact. The four groups below correspond to the [nineteen language topics](language.md).
+Choose a technique according to the job of the sentence. Keep the scientific meaning and the scope of the evidence intact. See the [index of twenty language topics](language.md) for detailed checks.
 
 ### Concepts and wording
 
-1. **Core verb.** Choose a precise verb that defines what the study does. Reuse it and its derivatives in the abstract, introduction, method, and conclusion.
+1. **Core verb.** Never use *We introduce …* to present an innovation or contribution. Switching to *is introduced* or mechanically replacing *introduce* with *propose* still leaves the action unclear. Use *propose*, *develop*, *design*, *derive*, or *establish* according to what the study actually does and the strength of its evidence. Prefer a verb that names the scientific change, such as *decouple*, *reformulate*, or *synthesize*. Reuse that verb and its derivatives across the abstract, introduction, method, and conclusion.
+
+   **Name-removal check.** Hide the method name, its acronym, and modifiers such as *new* and *novel*. Do the verb and object alone tell the reader what the study creates or changes? If only *propose a framework* remains, identify the operation and its object. If a contribution opens with *X is a method for …* and the next sentence supplies the defining action, lead with that action. If the source omits the action, flag the gap. For example, *RBN decouples functional depth from parameter depth* names the change. *RBN synthesizes each transformation from a shared dictionary of basis functions* describes the mechanism. Stop there once the reasoning is complete.
+
 2. **Concept names.** Keep the object and the distinguishing constraint in short headings. Develop the causal explanation in the text.
 3. **Memorability.** Check whether readers can restate the concept accurately without adding an unsupported claim.
 4. **Metaphor.** Use a figurative expression only if it maps precisely to the operation and substantially improves comprehension. See [wording examples](english-concepts.md).
@@ -146,7 +155,7 @@ Choose a technique according to the job of the sentence. Keep the scientific mea
 10. **Sentence endings.** Read the sentence alone, then with its successor. If their needs differ, complete the current judgment and recover the earlier premise in the next sentence.
 11. **Emphasis.** End with the operation, implication, or comparable change that most advances the argument. Spell out a key property even if it is inferable. Let syntax carry emphasis. Swap two freely movable phrases without changing the scope, then ask what each order highlights, which advances the paragraph, and what the reader should remember.
 12. **Continuity.** Retain the subject, promote a new object, name a prior result, recover a premise outside the subject, or switch between parallel subjects under one criterion.
-13. **Reference.** Use *this* plus the original noun when its referent is clear. Carry a property into the noun phrase when the next step needs that property.
+13. **Reference.** Use *this* plus the original noun when its referent is clear. Carry a property into the noun phrase when the next step needs that property. Check that the new predicate adds information.
 14. **Connectives.** Mark a relation the reader would otherwise miss. Do not infer causation from sequence alone. See [sentence pairs](english-flow.md).
 
 ### Claims and precision
@@ -157,6 +166,16 @@ Choose a technique according to the job of the sentence. Keep the scientific mea
 18. **Adverbs.** Ask whether readers would miss the implication without emphasis. Try a change in word order first.
 19. **Tense.** Use the simple present for the experimental setup, observations, and implications under discussion. Use the simple past for a specific completed act. The present perfect can connect prior developments to the current question. See [claim and tense examples](english-precision.md).
 
+### Punctuation
+
+20. **English punctuation.** Use a period when a scientific judgment is complete. Use commas according to the grammar of the sentence. Never join independent clauses with a comma alone.
+
+    - **Dashes.** Never use dashes as punctuation, including for asides, explanations, emphasis, contrasts, or conclusions. Use a clause, a phrase, or a separate sentence. Keep compound hyphens such as the one in *self-supervised learning* and mathematical minus signs.
+    - **Semicolons.** Reserve them for deliberate parallelism between clauses of equal rank and matching structure. Each clause must stand as a complete sentence. Otherwise use periods.
+    - **Colons.** Use one only after a heading-like phrase or short statement that introduces multiple subclaims or, at the start of a paragraph, leads into the whole paragraph. Express ordinary explanations, causes, results, and single examples directly in prose.
+
+    Preserve conditions and scope when splitting a sentence. Keep the original punctuation in verbatim quotations.
+
 ## Review
 
-Check only the requested scope. For framing, set the solution aside and establish the difficulty independently. For each limitation or challenge, check the need, the obstacle, the consequence, and the evidence linking them. Read the opening sentences together. Trace each innovation from its motivating problem to its design and evidence. Preserve exceptions, costs, and tradeoffs. Verify numbers, references, and the status of experiments against the supplied or verified sources. Never invent results, citations, significance, theorems, or approvals. When the author requests a lasting preference update, keep the numbering and both language versions aligned. Use the [review checks](review.md) and [evidence rules](evidence.md) where needed.
+Check only the requested scope. For framing, set the solution aside and establish the difficulty independently. For each limitation or challenge, check the need, the obstacle, the consequence, and the evidence linking them. Read the opening sentences together. Apply the last-sentence and name-removal checks, then check [punctuation](#punctuation). Trace each innovation from its motivating problem to its design and evidence. Preserve exceptions, costs, and tradeoffs. Verify numbers, references, and the status of experiments against the supplied or verified sources. Never invent results, citations, significance, theorems, or approvals. When the author requests a lasting preference update, keep the numbering and both language versions aligned. Use the [review checks](review.md) and [evidence rules](evidence.md) where needed.

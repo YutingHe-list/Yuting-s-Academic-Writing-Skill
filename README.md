@@ -49,11 +49,11 @@ To justify *preserves*, I need to give both methods the same initial masks and c
 
 ## How I use the skill
 
-The skill covers 13 writing principles and 19 topics in English academic prose. I use them at different stages of a manuscript.
+The skill covers 13 writing principles and 20 topics in English academic prose. I use them at different stages of a manuscript.
 
 - **Frame the paper.** Identify the research question and decide which designs answer distinct questions and which belong to the same innovation.
-- **Develop the argument.** State one central claim in each paragraph's opening sentence. Place a citation, example, or experimental observation where it supports a specific inference.
-- **Refine the language.** Choose a verb that captures the core idea. Reuse it or its derivatives in the abstract, introduction, method, and conclusion when they describe the same operation.
+- **Develop the argument.** State one central claim in each paragraph's opening sentence. Place a citation, example, or experimental observation where it supports a specific inference. Cut the last sentence if removing it leaves the information and reasoning intact.
+- **Refine the language.** Choose a verb that captures the core idea. Reuse it or its derivatives in the abstract, introduction, method, and conclusion when they describe the same operation. Hide the method name and words like *novel*. Do the verb and object still identify the contribution?
 - **Review the evidence.** Trace each conclusion back to the comparison that supports it. Separate observations from explanations that still need testing.
 
 ## Example prompts

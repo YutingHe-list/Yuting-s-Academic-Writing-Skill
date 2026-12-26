@@ -8,6 +8,12 @@
 
 **在构思创新时提炼核心研究动词。** 推敲 Research Insight 与 Innovation 时，主动寻找一个准确、具体又有概括力的英文动词，说明研究究竟做了什么。把动词与作用对象连起来读，检查它能否概括关键科学关系或解决策略，并体现与相近方法的区别。必要时用同根名词凝练研究概念。
 
+**用谓语写明贡献。** 禁止用 *We introduce …* 引出本文创新或贡献，也不要改用 *is introduced* 来回避。先确认实际做出的研究行为。提出方案可用 *propose*，开发方法用 *develop*，设计机制用 *design*，推导关系用 *derive*，证据足以确立性质时用 *establish*。有更准确的科学动词时优先写出改变的关系或操作，如 *decouple*、*reformulate*、*synthesize*。避免一律改成 *We propose …* 或把经验观察写成证明。
+
+**遮名自检。** 遮住方法名、缩写和 *new*、*novel* 等修饰语，只读主句的谓语和宾语。读者能否看出研究创造了什么、改变了什么？若只剩“提出一个框架”，就找出框架执行的核心操作及其对象。若贡献首句只写 *X is a method for …*，而下一句才点明方法的独特操作，就把该动作提到首句作主句谓语。若材料没有交代，指出所缺信息，不能凭名称补造机制。
+
+以 RBN 为例，拟写贡献时用 *We decouple functional depth from parameter depth* 说清改变的关系。解释机制时用 *RBN synthesizes each transformation from a shared dictionary of basis functions* 说明具体操作。两句的谓语分别服务于立意和技术行为。
+
 **让核心动词及其同根词贯穿全文。** 在 Abstract、Introduction、Method 和 Conclusion 中有意识地复用同一词根，让读者持续认出核心概念。按各节的任务改变词性、句法角色和论述重心。例如 RBN 用 *synthesis* 命名核心思想，用 *synthesize* 解释模型怎样形成各步变换。复用词汇时，每一处仍要完成所在章节的论述任务。
 
 **克制以语言多样性为目的的同义替换。** 对指向同一科学含义的核心名词、动词和固定搭配保持一致。只有当研究对象、技术操作、科学含义或论证力度确有变化时，才考虑换词。润色时检查每次替换是否表达了这种变化，避免把同一操作写成几种不同的操作。
