@@ -12,9 +12,9 @@
 
 | 写作范式 | 立意从哪里来 | 论证如何展开 |
 | --- | --- | --- |
-| **T · 任务需求驱动型** | 在具体场景中，什么困难导致了哪种错误？ | [MGANet](skills/yuting-academic-writing-skill/references/application-papers.md#同一属性有两个层次--mganet) 从肾脏分割中的灰度分布入手。图像内相邻结构对比度低，需要按任务选窗。病例之间灰度分布不同，需要按病例调整多窗信息的融合方式。 |
-| **P · 既有范式驱动型** | 既有范式依靠什么条件起作用？哪个环节限制了它？ | [BRBS](skills/yuting-academic-writing-skill/references/application-papers.md#同一范式的三个并列属性--brbs) 追踪图像配准生成的标注如何用于分割训练，分别考察单个样本的真实性、整组样本的多样性和模型对标注误差的鲁棒性。 |
-| **Q · 科学问题驱动型** | 哪种关系或机制需要解释？它在什么条件下成立？ | [VCR](skills/yuting-academic-writing-skill/references/method-papers.md#判别性与连续性--vcr) 研究表征如何兼顾判别性与连续性。沿同一结构观察特征能否连续变化，跨越语义边界时检验特征能否区分两侧。 |
+| **T · 任务需求驱动型** | 在具体场景中，什么困难导致了哪种错误？ | [MGANet](skills/yuting-academic-writing-skill/references/cases-task.md#同一属性有两个层次--mganet) 从肾脏分割中的灰度分布入手。图像内相邻结构对比度低，需要按任务选窗。病例之间灰度分布不同，需要按病例调整多窗信息的融合方式。 |
+| **P · 既有范式驱动型** | 既有范式依靠什么条件起作用？哪个环节限制了它？ | [BRBS](skills/yuting-academic-writing-skill/references/cases-paradigm.md#同一范式的三个并列属性--brbs) 追踪图像配准生成的标注如何用于分割训练，分别考察单个样本的真实性、整组样本的多样性和模型对标注误差的鲁棒性。 |
+| **Q · 科学问题驱动型** | 哪种关系或机制需要解释？它在什么条件下成立？ | [VCR](skills/yuting-academic-writing-skill/references/cases-question.md#判别性与连续性--vcr) 研究表征如何兼顾判别性与连续性。沿同一结构观察特征能否连续变化，跨越语义边界时检验特征能否区分两侧。 |
 
 ### 如何把实验结果写成论据
 
@@ -24,7 +24,7 @@
 
 **回答**
 
-这 3.3 个百分点反映的是完整方案相对原始单窗网络的提升。两组实验同时改变了选窗、窗口数量和融合方式。要讨论融合策略，应选取[消融实验中使用相同四个窗口的两组结果](skills/yuting-academic-writing-skill/references/experiment-examples.md#同一个结果怎样支持不同的判断)。这时两种融合策略的差距是 0.9 个百分点。
+这 3.3 个百分点反映的是完整方案相对原始单窗网络的提升。两组实验同时改变了选窗、窗口数量和融合方式。要讨论融合策略，应选取[消融实验中使用相同四个窗口的两组结果](skills/yuting-academic-writing-skill/references/cases-task.md#同一个结果怎样支持不同的判断)。这时两种融合策略的差距是 0.9 个百分点。
 
 **论文中可以这样写**
 
@@ -56,8 +56,8 @@ $skill-installer 请从 https://github.com/YutingHe-list/Yuting-s-Academic-Writi
 | 实验设计 | 待验证的主张、关键对照、观测指标和不同结果的含义。 |
 | 结果分析 | 关键观察、证据支持的结论和仍待验证的解释。 |
 | 论证规划 | 一句话概括主线，按章或段安排论点与论据。 |
-| 正文起草 | 完整正文。若写作中做了重要选择，在文后简述理由。 |
-| 原稿修改 | 连续改稿，必要说明集中放在文后。大范围重组先讨论方案。 |
+| 正文起草 | 交付完整正文。若有重要取舍需要作者判断，在文后简述理由。 |
+| 原稿修改 | [纯润色](skills/yuting-academic-writing-skill/references/revision.md#revision-模式的修改原则)只给改稿。科学含义、推理或论证顺序有变化时，在文后简述理由。大范围重组先讨论方案。 |
 | 论文审阅 | 整体判断、按影响排列的问题和优先改法。 |
 
 [输出详略](skills/yuting-academic-writing-skill/SKILL.md#三个输出详略层次)默认为**标准**。回答会说明影响论文的关键选择，只有反馈会改变后续工作时才提问。纯语言润色或按已定方案执行时适合**简洁**输出。需要比较方案、展开推导或详细审阅时适合**深入**输出。
@@ -76,7 +76,7 @@ $skill-installer 请从 https://github.com/YutingHe-list/Yuting-s-Academic-Writi
 
 **修改英文稿件**
 
-> 请用英文润色这段话，保留原意、公式、引用和论断力度。纯语言修改直接给改稿。如果调整了论证顺序，请在改稿后用中文简要说明原因。
+> 请用英文修改这段话，保留科学含义、公式、引用和论断力度。纯语言修改直接给改稿。如果需要调整论证顺序，请在改稿后用中文简要说明原因。
 
 ## 许可证
 

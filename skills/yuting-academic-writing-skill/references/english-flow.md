@@ -66,7 +66,7 @@
 
 **中心名词足以承接时，优先用简洁的 This + 名词。** 刚定义了对象，接下来只需说明它的另一项性质时，可用 *this target* 等简短主语。也可用一个准确的名词概括前句的整项判断。合并前文并列的多项性质时，按指代范围改用复数，如 RBN 从单独讨论逼近性质转到综合两项性质时，用 *these properties* 回指两者。
 
-**回指后要推进推理。** 例如 *This score determines which sample enters the next batch* 交代了评分在下一步的作用。若 *This demonstrates …* 只把已经成立的判断再说一遍，按[删末句自检](paragraphs.md#段落论证)删除整句。用同一标准判断 *Together, …* 等开头，保留由多项证据首次推出的必要判断。
+**回指后要推进推理。** *This score determines which sample enters the next batch.* 交代了评分的用途，应保留。若 *This demonstrates …* 只复述已经成立的判断，按[删末句自检](paragraphs.md#段落论证)删除整句。遇到 *Together, …* 等开头，先找直接依赖多项证据的新判断。若确有新判断，直接写出对象、关系与条件。若只是在评价结果，删去整句，换成别的引导词仍会重复。
 
 试删定语后连读两句。若仍能认出对象，却不易看出本句所需的前提、对照或范围，保留起作用的定语。若两者都清楚，就省去重复信息。
 

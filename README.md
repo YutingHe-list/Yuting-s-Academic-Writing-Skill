@@ -12,9 +12,9 @@ I start with what a **Task** requires, where an existing **Paradigm** falls shor
 
 | Approach | Starting point | How the argument develops |
 | --- | --- | --- |
-| **T · Task-Driven** | What makes a specific task difficult, and what errors result? | [MGANet](skills/yuting-academic-writing-skill/references/application-papers.md#同一属性有两个层次--mganet) addresses low contrast between adjacent renal structures by selecting intensity windows for the task. Because intensity distributions vary across patients, the model adapts how it combines these windows for each scan. |
-| **P · Paradigm-Driven** | What makes an existing paradigm work, and where does it break down? | [BRBS](skills/yuting-academic-writing-skill/references/application-papers.md#同一范式的三个并列属性--brbs) traces how image registration generates labels for segmentation training. It examines the realism of each sample, the diversity of the set, and the model’s robustness to labeling errors. |
-| **Q · Question-Driven** | What relationship or mechanism needs explaining? Under what conditions does it hold? | [VCR](skills/yuting-academic-writing-skill/references/method-papers.md#判别性与连续性--vcr) asks how to reconcile discriminability and continuity in representation learning. Do features vary smoothly within a structure? Do they distinguish the two sides of a semantic boundary? |
+| **T · Task-Driven** | What makes a specific task difficult, and what errors result? | [MGANet](skills/yuting-academic-writing-skill/references/cases-task.md#同一属性有两个层次--mganet) addresses low contrast between adjacent renal structures by selecting intensity windows for the task. Because intensity distributions vary across patients, the model adapts how it combines these windows for each scan. |
+| **P · Paradigm-Driven** | What makes an existing paradigm work, and where does it break down? | [BRBS](skills/yuting-academic-writing-skill/references/cases-paradigm.md#同一范式的三个并列属性--brbs) traces how image registration generates labels for segmentation training. It examines the realism of each sample, the diversity of the set, and the model’s robustness to labeling errors. |
+| **Q · Question-Driven** | What relationship or mechanism needs explaining? Under what conditions does it hold? | [VCR](skills/yuting-academic-writing-skill/references/cases-question.md#判别性与连续性--vcr) asks how to reconcile discriminability and continuity in representation learning. Do features vary smoothly within a structure? Do they distinguish the two sides of a semantic boundary? |
 
 ### Turning a result into evidence
 
@@ -24,7 +24,7 @@ I start with what a **Task** requires, where an existing **Paradigm** falls shor
 
 **Answer**
 
-The full method outperforms the original single-window network by 3.3 percentage points. The comparison changes which windows the model uses, how many it uses, and how it combines them. To assess fusion, use [the two ablation results with the same four windows](skills/yuting-academic-writing-skill/references/experiment-examples.md#同一个结果怎样支持不同的判断). The gap between the two fusion strategies is 0.9 percentage points.
+The full method outperforms the original single-window network by 3.3 percentage points. The comparison changes which windows the model uses, how many it uses, and how it combines them. To assess fusion, use [the two ablation results with the same four windows](skills/yuting-academic-writing-skill/references/cases-task.md#同一个结果怎样支持不同的判断). The gap between the two fusion strategies is 0.9 percentage points.
 
 **Suggested wording**
 
@@ -56,8 +56,8 @@ Describe what you need. The skill selects one of [seven working modes](skills/yu
 | Experiment Design | A claim to test, controls, measurements, and what different outcomes would mean. |
 | Result Analysis | The key observation, the conclusion it supports, and any gaps in the explanation. |
 | Argument Planning | A one-sentence argument and an outline connecting claims to evidence. |
-| Drafting | A complete draft followed by a brief explanation of consequential new choices. |
-| Revision | A clean revision with any necessary notes after the text. Major restructuring starts with a proposal. |
+| Drafting | The requested text, with a short note when a substantive choice needs your judgment. |
+| Revision | [Language edits](skills/yuting-academic-writing-skill/references/revision.md#revision) return the revised text alone. Changes to meaning, reasoning, or the order of the argument come with a brief explanation. Major restructuring starts with a proposal. |
 | Reviewing | An overall judgment, problems ranked by impact, and the first fix to make. |
 
 [Standard](skills/yuting-academic-writing-skill/references/tpq-en.md#three-levels-of-detail) is the default. The answer explains important choices and asks for feedback only when it would change the work. **Concise** suits wording edits and agreed plans. **In-depth** suits a close comparison or a detailed review.
@@ -76,7 +76,7 @@ The [13 writing principles](skills/yuting-academic-writing-skill/references/tpq-
 
 **Revise a paragraph**
 
-> Polish this paragraph in English. Preserve the meaning, equations, citations, and strength of each claim. For wording edits, return just the revised paragraph. If you change the order of the argument, briefly explain why in Chinese after the revision.
+> Revise this paragraph in English. Preserve the scientific meaning, equations, citations, and strength of each claim. For wording edits, return just the revised paragraph. If you need to reorder the reasoning, briefly explain why in Chinese after the revision.
 
 ## License
 
