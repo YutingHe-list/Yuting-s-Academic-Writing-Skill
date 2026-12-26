@@ -1,16 +1,38 @@
 # Yuting's Academic Writing Skill
 
-*From framing a research question to choosing the right verb.*
+**English** · [简体中文](README.zh-CN.md) · [TPQ Writing Framework](#tpq-writing-framework) · [Quick start](#quick-start) · [What to expect](#what-to-expect) · [Example prompts](#example-prompts)
 
-**English** · [简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [TPQ](#tpq-writing-framework) · [What to expect](#what-to-expect) · [Example prompts](#example-prompts)
+**A scientific paper is an argument.** Before I start a draft, I try to state the paper’s central claim in one sentence. Then I ask which experiment or theoretical result would test it most directly.
 
-**A scientific paper is an argument.** Before I write about a method, I ask what the paper needs to establish and what evidence would support that claim. I return to the same question when I choose the verb in a single sentence.
+I built this skill from my experience writing papers in machine learning, computer vision, and medical imaging. It uses the **TPQ Writing Framework** to help authors develop an argument and design experiments around a research question. It supports planning, drafting, revising, and reviewing papers in English and Chinese.
 
-I built this skill from my experience writing papers in machine learning, computer vision, and medical imaging. It supports planning, drafting, revising, and reviewing papers in English and Chinese.
+## TPQ Writing Framework
+
+I start with what a **Task** requires, where an existing **Paradigm** falls short, or which scientific **Question** remains open. That choice shapes how I open the introduction, motivate the method, and decide what the experiments need to establish.
+
+| Approach | Starting point | How the argument develops |
+| --- | --- | --- |
+| **T · Task-Driven** | What makes a specific task difficult, and what errors result? | [MGANet](skills/yuting-academic-writing-skill/references/application-papers.md#同一属性有两个层次--mganet) addresses low contrast between adjacent renal structures by selecting intensity windows for the task. Because intensity distributions vary across patients, the model adapts how it combines these windows for each scan. |
+| **P · Paradigm-Driven** | What makes an existing paradigm work, and where does it break down? | [BRBS](skills/yuting-academic-writing-skill/references/application-papers.md#同一范式的三个并列属性--brbs) traces how image registration generates labels for segmentation training. It examines the realism of each sample, the diversity of the set, and the model’s robustness to labeling errors. |
+| **Q · Question-Driven** | What relationship or mechanism needs explaining? Under what conditions does it hold? | [VCR](skills/yuting-academic-writing-skill/references/method-papers.md#判别性与连续性--vcr) asks how to reconcile discriminability and continuity in representation learning. Do features vary smoothly within a structure? Do they distinguish the two sides of a semantic boundary? |
+
+### Turning a result into evidence
+
+**Question**
+
+> Mean Dice rises from 84.6% to 87.9% with MGANet. Can I attribute the gain of 3.3 percentage points to patient-specific fusion?
+
+**Answer**
+
+The full method outperforms the original single-window network by 3.3 percentage points. The comparison changes which windows the model uses, how many it uses, and how it combines them. To assess fusion, use [the two ablation results with the same four windows](skills/yuting-academic-writing-skill/references/experiment-examples.md#同一个结果怎样支持不同的判断). The gap between the two fusion strategies is 0.9 percentage points.
+
+**Suggested wording**
+
+> Given the same four input windows, patient-specific fusion achieves a mean Dice score of 87.9% across the four renal structures, compared with 87.0% for simple averaging (Table 2).
 
 ## Quick start
 
-To install the skill in Codex, send this prompt in a Codex session.
+Send this installation request in Codex.
 
 ```text
 $skill-installer Install the skill from https://github.com/YutingHe-list/Yuting-s-Academic-Writing-Skill/tree/main/skills/yuting-academic-writing-skill
@@ -18,47 +40,15 @@ $skill-installer Install the skill from https://github.com/YutingHe-list/Yuting-
 
 For a project-specific installation, copy the entire [`yuting-academic-writing-skill`](skills/yuting-academic-writing-skill/) folder into `.agents/skills/` at the root of your project. Keep `SKILL.md`, `references/`, `agents/`, and `assets/` together.
 
-Try it with a paragraph from your draft.
+To start with the central question, attach your research notes and preliminary results.
 
-> $yuting-academic-writing-skill Identify the central claim of this paragraph. Which sentence provides the strongest evidence for it? Flag any inference that still needs support.
+> $yuting-academic-writing-skill Which question should organize this paper? State the central claim in one sentence. Identify the strongest evidence for it and any missing comparison that could change the conclusion. Hold off on drafting.
 
-You can also read the [English guide](skills/yuting-academic-writing-skill/references/tpq-en.md) or the [Chinese guide](skills/yuting-academic-writing-skill/SKILL.md) directly. The [detailed case notes](skills/yuting-academic-writing-skill/references/) are primarily in Chinese. See [Codex skill setup](https://developers.openai.com/codex/skills/) for installation options.
-
-## TPQ Writing Framework
-
-The **TPQ Writing Framework** is at the core of my approach. TPQ stands for **Task**, **Paradigm**, and **Question**. I start with what a task requires, where an existing paradigm falls short, or which scientific question remains open. That choice shapes the argument from the introduction through the method and experiments to the conclusion.
-
-### One study, three ways to frame it
-
-Suppose a vessel segmentation model predicts a mask and then refines it. Changing only the refinement step raises mean Dice from 0.82 to 0.85 on the same test set. What should the paper establish next?
-
-| Approach | Central question | Evidence to seek |
-| --- | --- | --- |
-| **T · Task-Driven** | Does the final mask retain more thin branches? | Compare the fraction of reference branches recovered in each diameter range. |
-| **P · Paradigm-Driven** | Does the original refinement step remove branches that the initial mask captured? | Give both refiners identical initial masks. Track which branches each retains, removes, or recovers. |
-| **Q · Question-Driven** | At the same overlap, how does the location of an error affect vessel connectivity? | Hold the number of false positives and false negatives fixed. Compare connectivity when missed voxels lie at vessel margins or branch junctions. |
-
-### Why the verb matters
-
-The result supports the first sentence below. The second makes a claim about individual branches that the aggregate score alone cannot establish.
-
-- With the new refinement step, mean Dice **increases** from 0.82 to 0.85.
-- The new refinement step **preserves** more thin vessel branches.
-
-To justify *preserves*, I need to give both methods the same initial masks and compare which thin branches each retains. Choosing the verb helps me identify the missing comparison.
-
-## How I use the skill
-
-The skill covers 13 writing principles and 20 topics in English academic prose. I use them at different stages of a manuscript.
-
-- **Frame the paper.** Identify the research question and decide which designs answer distinct questions and which belong to the same innovation.
-- **Develop the argument.** State one central claim in each paragraph's opening sentence. Place a citation, example, or experimental observation where it supports a specific inference. Cut the last sentence if removing it leaves the information and reasoning intact.
-- **Refine the language.** Choose a verb that captures the core idea. Reuse it or its derivatives in the abstract, introduction, method, and conclusion when they describe the same operation. Hide the method name and words like *novel*. Do the verb and object still identify the contribution?
-- **Review the evidence.** Trace each conclusion back to the comparison that supports it. Separate observations from explanations that still need testing.
+The three paper examples above link to case notes in Chinese. You can read the [English guide](skills/yuting-academic-writing-skill/references/tpq-en.md) and [Chinese guide](skills/yuting-academic-writing-skill/SKILL.md) or [browse the case notes](skills/yuting-academic-writing-skill/references/). See [Codex skill setup](https://developers.openai.com/codex/skills/) for installation options.
 
 ## What to expect
 
-Describe the result you need in your own words. The skill selects one of [seven working modes](skills/yuting-academic-writing-skill/references/tpq-en.md#seven-working-modes) and adjusts the detail to the decision at hand. You can also specify the format or ask for just the text.
+Describe what you need. The skill selects one of [seven working modes](skills/yuting-academic-writing-skill/references/tpq-en.md#seven-working-modes). You can also specify the format and language of the response.
 
 | Mode | What you receive |
 | --- | --- |
@@ -72,17 +62,21 @@ Describe the result you need in your own words. The skill selects one of [seven 
 
 [Standard](skills/yuting-academic-writing-skill/references/tpq-en.md#three-levels-of-detail) is the default. The answer explains important choices and asks for feedback only when it would change the work. **Concise** suits wording edits and agreed plans. **In-depth** suits a close comparison or a detailed review.
 
-For example, if I ask what the Dice result supports, I get the observation and its limits. If I ask how to test branch retention, I get a comparison I can run.
-
 ## Example prompts
 
-Use `$yuting-academic-writing-skill` with your notes, draft, or results. Specify the language of the feedback and the manuscript separately if they differ.
+The [13 writing principles](skills/yuting-academic-writing-skill/references/tpq-en.md#thirteen-principles) guide the argument across sections and within paragraphs. The [20 topics in academic English](skills/yuting-academic-writing-skill/references/tpq-en.md#english-prose) address how to express it. Try these prompts with your own material.
 
-> My study aims to retain thin vessel branches. Changing the refinement step raises mean Dice from 0.82 to 0.85. Use the TPQ Writing Framework to identify the strongest framing, state one supported claim, and propose a test of branch retention.
+**Identify distinct contributions**
 
-> Compare my Introduction and Method. Which design addresses each challenge? Flag any design whose motivation is missing. Do not rewrite the paper yet.
+> Here are my method and ablation results. What problem does each design address? Which designs warrant separate contributions, and which belong under the same contribution?
 
-> Revise this paragraph in English and explain the edits in Chinese. Preserve the equations, citations, and strength of each claim. Explain why you chose the main verb.
+**Check the argument**
+
+> Read just the opening sentence of each paragraph in my Introduction. Can a reader follow the reasoning from the research problem to the proposed method? Point out the first gap, if any, and explain what would fill it.
+
+**Revise a paragraph**
+
+> Polish this paragraph in English. Preserve the meaning, equations, citations, and strength of each claim. For wording edits, return just the revised paragraph. If you change the order of the argument, briefly explain why in Chinese after the revision.
 
 ## License
 
